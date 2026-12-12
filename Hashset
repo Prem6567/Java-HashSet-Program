@@ -1,0 +1,45 @@
+import java.util.HashSet;
+
+public class HashSetProgram {
+    public static void main(String[] args) {
+
+        HashSet<String> fruits = new HashSet<>();
+
+        // Adding elements
+        fruits.add("Apple");
+        fruits.add("Banana");
+        fruits.add("Mango");
+        fruits.add("Orange");
+
+        // Display elements
+        System.out.println("HashSet Elements: " + fruits);
+
+        // Adding duplicate element
+        fruits.add("Apple");
+
+        System.out.println("After Adding Duplicate: " + fruits);
+
+        // Checking element
+        System.out.println("Contains Mango: " + fruits.contains("Mango"));
+
+        // Removing element
+        fruits.remove("Banana");
+
+        System.out.println("After Removing Banana: " + fruits);
+
+        // Size of HashSet
+        System.out.println("Total Elements: " + fruits.size());
+
+        // Iterating HashSet
+        System.out.println("All Fruits:");
+
+        for (String fruit : fruits) {
+            System.out.println(fruit);
+        }
+
+        // Clearing HashSet
+        fruits.clear();
+
+        System.out.println("After Clearing: " + fruits);
+    }
+}
